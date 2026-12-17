@@ -1,0 +1,27 @@
+body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif; background: transparent; }
+
+#panel {
+    position: fixed; top: 0; right: 0; height: 100vh; width: 380px;
+    background: rgba(15, 15, 20, 0.95); color: #eee;
+    border-left: 2px solid #d4af37; padding: 15px; box-sizing: border-box;
+    overflow-y: auto; transition: transform 0.3s ease;
+}
+#panel.hidden { transform: translateX(110%); }
+
+.header h1 { margin: 0; font-size: 20px; color: #d4af37; letter-spacing: 2px; }
+#vehinfo { font-size: 12px; color: #999; }
+#closeBtn { float: right; background: #b03030; color: #fff; border: none; padding: 6px 10px; cursor: pointer; border-radius: 4px; }
+
+.section { margin-top: 18px; background: rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; }
+.section h2 { margin: 0 0 10px; font-size: 15px; color: #d4af37; }
+
+label { display: block; font-size: 12px; margin: 8px 0 4px; color: #ccc; }
+select, input[type=range], input[type=color] { width: 100%; box-sizing: border-box; }
+input[type=color] { height: 34px; border: none; background: none; cursor: pointer; }
+
+#applyBtn {
+    width: 100%; margin-top: 15px; padding: 12px; font-size: 15px; font-weight: bold;
+    background: linear-gradient(90deg, #d4af37, #b8962e); color: #111;
+    border: none; border-radius: 6px; cursor: pointer;
+}
+#applyBtn:hover { filter: brightness(1.1); }

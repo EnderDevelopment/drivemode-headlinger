@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<title>Headlinger Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="panel" class="hidden">
+    <div class="header">
+        <h1>HEADLINGER PANEL</h1>
+        <span id="vehinfo">Kocsi: - | Rendszám: -</span>
+        <button id="closeBtn">✕ Bezárás</button>
+    </div>
+
+    <div class="content">
+        <div class="section">
+            <h2>🛞 Kerék / Gumi</h2>
+            <label>Gumi típus</label>
+            <select id="wheelType">
+                <option value="0">Sport</option>
+                <option value="1">Muscle</option>
+                <option value="2">Lowrider</option>
+                <option value="3">SUV</option>
+                <option value="4">Offroad</option>
+                <option value="5">Tuning</option>
+                <option value="6">High End</option>
+                <option value="8">Benny's</option>
+            </select>
+            <label>Kerék méret: <span id="wheelSizeVal">1.0</span></label>
+            <input type="range" id="wheelSize" min="0.5" max="2.0" step="0.05" value="1.0">
+            <label>Kerék szélesség: <span id="wheelWidthVal">1.0</span></label>
+            <input type="range" id="wheelWidth" min="0.5" max="2.0" step="0.05" value="1.0">
+        </div>
+
+        <div class="section">
+            <h2>🚀 Gyorsítás / Motor</h2>
+            <label>Motor erő (gyorsítás): <span id="engineVal">1.0</span>x</label>
+            <input type="range" id="engine" min="0.5" max="5.0" step="0.1" value="1.0">
+            <label>Sebességváltó szint</label>
+            <select id="transmission">
+                <option value="0">Gyári</option>
+                <option value="1">1. szint</option>
+                <option value="2">2. szint</option>
+                <option value="3">3. szint (verseny)</option>
+            </select>
+            <label>Fék szint</label>
+            <select id="brakes">
+                <option value="0">Gyári</option>
+                <option value="1">1. szint</option>
+                <option value="2">2. szint (verseny)</option>
+            </select>
+            <label>Futómű szint</label>
+            <select id="suspension">
+                <option value="0">Gyári</option>
+                <option value="1">Alacsonyabb</option>
+                <option value="2">Sport</option>
+                <option value="3">Verseny</option>
+            </select>
+        </div>
+
+        <div class="section">
+            <h2>🎨 Színek</h2>
+            <label>Elsődleges szín</label>
+            <input type="color" id="primaryColor" value="#ff0000">
+            <label>Másodlagos szín</label>
+            <input type="color" id="secondaryColor" value="#000000">
+        </div>
+    </div>
+
+    <button id="applyBtn">✔ Alkalmazás</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
